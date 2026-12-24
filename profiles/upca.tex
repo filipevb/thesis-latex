@@ -1,0 +1,42 @@
+% =====================================================================
+% Profile: Universidade Politécnica do Cávado e do Ave (UPCA)
+% Unofficial. Layout of the IPCA/UPCA master's thesis model; confirm the
+% rules in force with the academic services. Logo NOT included: set
+% logo = {...} and logo on band = {...} in config.tex.
+% =====================================================================
+\thesissetup{
+  institution             = {Universidade Politécnica do Cávado e do Ave},
+  institution short       = {UPCA},
+  degree                  = {Mestre},
+
+  primary color = 00C83C,
+  accent color  = 0A4E33,
+  soft color    = E8F3EE,
+
+  fonts              = times,
+  heading font       = \sffamily,
+  uppercase headings = true,
+
+  geometry       = {left=3cm, right=2.5cm, top=3.5cm, bottom=3cm},
+  cover geometry = {left=6.5cm, right=3.25cm, bottom=4cm},
+  cover band     = true,
+  cover band height = 6.28cm,
+}
+\thesisstring{contents}{Índice}{Contents}
+\thesisstring{lof}{Índice de Figuras}{List of Figures}
+\thesisstring{lot}{Índice de Tabelas}{List of Tables}
+\thesisstring{bibliography}{Referências Bibliográficas}{References}
+\thesisstring{appendix}{Anexo}{Appendix}
+\thesisstring{decl-course}{Designação do Curso de Mestrado}{Master's programme}
+
+% Reproduction declaration (always in Portuguese). Choose the option in
+% main.tex: \makedeclaration[integral] | [parcial] | [nenhuma]
+\thesisdeclaration{%
+  \begin{otherlanguage}{portuguese}%
+  \noindent Nos exemplares das Dissertações/Projetos/Relatórios de Estágio de mestrado ou de outros trabalhos entregues para prestação de Provas Públicas, e dos quais é obrigatoriamente enviado exemplares para depósito legal, deve constar uma das seguintes declarações:
+  \begin{declarationoptions}
+    \declarationoption{integral}{É AUTORIZADA A REPRODUÇÃO INTEGRAL DESTA DISSERTAÇÃO/TRABALHO APENAS PARA EFEITOS DE INVESTIGAÇÃO, MEDIANTE DECLARAÇÃO ESCRITA DO INTERESSADO, QUE A TAL SE COMPROMETE;}
+    \declarationoption{parcial}{É AUTORIZADA A REPRODUÇÃO PARCIAL DESTA DISSERTAÇÃO/TRABALHO (indicar, caso tal seja necessário, n.º máximo de páginas, ilustrações, gráficos, etc.), APENAS PARA EFEITOS DE INVESTIGAÇÃO, MEDIANTE DECLARAÇÃO ESCRITA DO INTERESSADO, QUE A TAL SE COMPROMETE;}
+    \declarationoption{nenhuma}{DE ACORDO COM A LEGISLAÇÃO EM VIGOR, NÃO É PERMITIDA A REPRODUÇÃO DE QUALQUER PARTE DESTA DISSERTAÇÃO/TRABALHO}
+  \end{declarationoptions}
+  \end{otherlanguage}}

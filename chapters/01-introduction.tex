@@ -1,0 +1,87 @@
+\chapter{Introdução}
+\label{cap:introducao}
+Este capítulo de exemplo mostra os elementos de formatação disponíveis no template. Com o perfil \code{upca}, o texto do corpo usa Times a 10~pt com espaçamento de 1,5 e os títulos usam Helvetica em maiúsculas. Os termos em inglês escrevem-se com \code{\textbackslash en\{...\}}, por exemplo \en{retrieval-augmented generation}, e os identificadores com \code{\textbackslash code\{...\}}.
+
+\section{Citações}
+\label{sec:citacoes}
+As referências seguem a norma APA~7 e são geradas pelo \code{biblatex} com o estilo \code{apa}. Uma citação entre parênteses escreve-se com \code{\textbackslash parencite}: a metodologia \en{Design Science Research} é descrita por vários autores \parencite{hevner2004dsr}. Uma citação narrativa escreve-se com \code{\textbackslash textcite}: \textcite{lewis2020rag} propuseram a geração aumentada por recuperação, que usa um recuperador denso \parencite{karpukhin2020dpr}. Várias citações juntam-se no mesmo comando \parencite{cohen1960kappa,hendrycks2021cuad}.
+
+\section{Listas e equações}
+\label{sec:listas}
+As listas têm espaçamento reduzido:
+\begin{itemize}
+  \item primeiro elemento;
+  \item segundo elemento, com uma referência à Secção~\ref{sec:figuras};
+  \item terceiro elemento.
+\end{itemize}
+
+A concordância entre dois avaliadores pode ser medida com o coeficiente kappa de Cohen, apresentado na Equação~\eqref{eq:kappa}, em que $p_o$ é a concordância observada e $p_e$ a concordância esperada por acaso:
+\begin{equation}
+  \kappa = \frac{p_o - p_e}{1 - p_e}
+  \label{eq:kappa}
+\end{equation}
+
+\section{Figuras}
+\label{sec:figuras}
+As figuras têm a legenda por baixo e as tabelas por cima. A \figref{fig:exemplo} é um diagrama TikZ; uma imagem inclui-se com \code{\textbackslash includegraphics}, a partir da pasta \code{images/}. A legenda curta, entre parênteses retos, é a que aparece no índice de figuras.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[node distance=1.2cm,
+      caixa/.style={draw=ThesisAccent,fill=ThesisSoft,rounded corners=2pt,minimum width=2.6cm,minimum height=0.9cm,font=\small\sffamily},
+      seta/.style={-{Stealth},thick,ThesisAccent}]
+    \node[caixa] (a) {Pergunta};
+    \node[caixa,right=of a] (b) {Recuperação};
+    \node[caixa,right=of b] (c) {Resposta};
+    \draw[seta] (a) -- (b);
+    \draw[seta] (b) -- (c);
+  \end{tikzpicture}
+  \caption[Diagrama de exemplo]{Diagrama de exemplo desenhado em TikZ, com as cores do perfil.}
+  \label{fig:exemplo}
+\end{figure}
+
+\section{Tabelas}
+\label{sec:tabelas}
+A \tabref{tab:exemplo} usa \code{booktabs} e \code{tabularx}; as colunas \code{L} e \code{C} são colunas \code{X} alinhadas à esquerda e ao centro.
+
+\begin{table}[htbp]
+  \centering
+  \caption[Tabela de exemplo]{Tabela de exemplo com \code{booktabs} e \code{tabularx}.}
+  \label{tab:exemplo}
+  \small
+  \begin{tabularx}{\textwidth}{@{}lLC@{}}
+    \toprule
+    Condição & Descrição & Resultado \\
+    \midrule
+    A & Configuração de base, sem componentes adicionais & 0,61 \\
+    B & Base com um componente acrescentado, descrito numa frase mais longa para mostrar a quebra de linha & 0,67 \\
+    C & Base com dois componentes acrescentados & 0,72 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+As tabelas longas, que continuam na página seguinte, usam \code{xltabular}, como a \tabref{tab:longa}.
+
+\begin{xltabular}{\textwidth}{@{}lL@{}}
+  \caption[Tabela longa de exemplo]{Tabela longa de exemplo com \code{xltabular}.}
+  \label{tab:longa}\\
+  \toprule
+  Termo & Definição \\
+  \midrule
+  \endfirsthead
+  \toprule
+  Termo & Definição (continuação) \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  Termo 1 & \lipsum[1][1-2] \\
+  Termo 2 & \lipsum[2][1-2] \\
+  Termo 3 & \lipsum[3][1-2] \\
+\end{xltabular}
+
+\section{Conteúdo por preencher}
+\label{sec:pendente}
+Com a opção \code{showpending}, o comando \code{\textbackslash pending\{...\}} mostra uma caixa como a seguinte. Sem a opção, a caixa fica oculta e a compilação emite um aviso, para que nada fique por preencher na versão entregue.
+
+\pending{descrever aqui o que falta escrever.}

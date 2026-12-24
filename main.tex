@@ -1,0 +1,43 @@
+% =====================================================================
+% thesis-latex: main document
+% Build: latexmk (pdflatex + biber; see README.md)
+% Class options: portuguese (default) | english, showpending, report options
+% =====================================================================
+\documentclass[showpending]{thesis-latex}
+
+\usepackage{lipsum}           % example text only; remove
+
+\input{config}
+\addbibresource{bibliography/references.bib}
+
+\begin{document}
+% ----------------------------- COVER ---------------------------------
+\makecover
+\maketitlepage
+
+% After signing, replace the next line with:
+% \includepdf[pages={1}]{declaration-signed.pdf}\cleardoublepage
+\makedeclaration[parcial]
+
+% -------------------------- FRONT MATTER -----------------------------
+\thesisfrontmatter
+% \input{frontmatter/funding}       % only if there is funding to declare
+\input{frontmatter/resumo}
+\input{frontmatter/abstract}
+\input{frontmatter/acknowledgments}
+\input{frontmatter/ai-use}
+\input{frontmatter/dedication}
+\input{frontmatter/abbreviations}
+\thesislists[2]
+
+% --------------------------- MAIN MATTER -----------------------------
+\thesismainmatter
+\input{chapters/01-introduction}
+\input{chapters/02-background}
+\input{chapters/03-conclusions}
+
+% --------------------------- BACK MATTER -----------------------------
+\thesisbackmatter
+\thesisbibliography
+\input{appendices/appendices}
+\end{document}

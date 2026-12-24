@@ -1,0 +1,24 @@
+Copyright (C) 2026 Filipe Vilas-Boas
+
+thesis-latex.cls
+----------------
+This work may be distributed and/or modified under the conditions of the
+LaTeX Project Public License, either version 1.3c of this license or (at your
+option) any later version. The latest version of this license is in
+  https://www.latex-project.org/lppl.txt
+and version 1.3c or later is part of all distributions of LaTeX version
+2008 or later.
+
+This work has the LPPL maintenance status `maintained'.
+The Current Maintainer of this work is Filipe Vilas-Boas.
+This work consists of the file thesis-latex.cls.
+
+Other files
+-----------
+The profiles (profiles/), the example document and its content files
+(main.tex, config.tex, frontmatter/, chapters/, appendices/, bibliography/),
+latexmkrc and scripts/ may be used, modified and distributed without
+restriction.
+
+Names and logos of institutions belong to the respective institutions and
+are not covered by this license. No logo is distributed with this work.

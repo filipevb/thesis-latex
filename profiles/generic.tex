@@ -1,0 +1,32 @@
+% =====================================================================
+% Generic profile: neutral layout, no declaration.
+% Copy this file to profiles/<institution>.tex to create a new profile.
+% Every key is optional; omitted keys keep the class defaults.
+% =====================================================================
+\thesissetup{
+  institution             = {Nome da Instituição},
+  institution short       = {SIGLA},
+  degree                  = {Mestre},
+
+  primary color = 1F3A5F,                 % HTML colour codes, without #
+  accent color  = 1F3A5F,
+  soft color    = EEF2F7,
+
+  fonts               = lmodern,          % times | lmodern | none (load your own)
+  heading font        = \sffamily,
+  uppercase headings  = true,
+
+  geometry       = {left=3cm, right=2.5cm, top=3.5cm, bottom=3cm},
+  cover geometry = {left=6.5cm, right=3.25cm, bottom=4cm},
+  cover band     = false,                 % true: coloured band at the top of the cover
+}
+% Preposition before the institution on the cover (Portuguese / English)
+% \thesisstring{submitted-to}{ao}{to}
+% Names of the lists (Portuguese / English)
+% \thesisstring{contents}{Índice}{Contents}
+% \thesisstring{lof}{Lista de Figuras}{List of Figures}
+% \thesisstring{lot}{Lista de Tabelas}{List of Tables}
+% \thesisstring{bibliography}{Referências}{References}
+
+% Declaration (optional): see profiles/upca.tex for an example
+% \thesisdeclaration{...}
